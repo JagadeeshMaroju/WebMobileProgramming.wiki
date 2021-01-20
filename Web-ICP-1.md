@@ -10,7 +10,7 @@ The below screen shots shows that WebStorm was installed on my system:
 **Steps to be followed:**
 * I already have an account in GitHub. Created a repository with name "WebMobileProgramming".
 
-[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Account.png]]  
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Account.png]]  
 
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Repository%20Creation.png]]
