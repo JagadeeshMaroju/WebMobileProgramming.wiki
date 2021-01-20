@@ -10,14 +10,16 @@ The below screen shots shows that WebStorm was installed on my system:
 **Steps to be followed:**
 * I already have an account in GitHub. Created a repository with name "WebMobileProgramming".
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/GitRepositoryCreation_ScreenShots/Repository_Creation.PNG]]  
+[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Account.png]]  
 
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/GitRepositoryCreation_ScreenShots/AfterCreatingRepository.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Repository%20Creation.png]]
+
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20Repository%20Created.png]]
 
 * Next I have cloned the repository into my local machine by using GitBash command line interface for GibHub.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/GitRepositoryCreation_ScreenShots/git%20clone.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Repository%20Clone.png]]
 
 * Then I have created two folders(Documentation and Source) in local repository.
 
