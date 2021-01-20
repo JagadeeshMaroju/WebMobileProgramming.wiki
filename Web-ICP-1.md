@@ -27,9 +27,9 @@ The below screen shots shows that WebStorm was installed on my system:
 
 Here I have copied some of the screenshots into document folder in the local repository and the i have committed the changes and then pushed to remote repository by using GiTBash command prompt.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Commit%26Push_ScreenShots/ScreenShots%20commit.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Git%20push.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Commit%26Push_ScreenShots/ScreenShots%20commit.PNG]]
+
 
 
 ## **4. Create an HTML document named "index.html" and place it in the source folder**
