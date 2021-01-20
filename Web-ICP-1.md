@@ -4,7 +4,7 @@ In this ICP we are going to install WebStorm IDE,create sample project in webSto
 ## **1. Show that you have WebStorm installed on your machine**
 The below screen shots shows that WebStorm was installed on my system:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/WebStromInstallation_ScreenShots/WebStrom.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Webstrom.png]]
 
 ## **2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub**
 **Steps to be followed:**
