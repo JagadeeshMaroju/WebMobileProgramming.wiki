@@ -52,14 +52,8 @@ In this step I have written some stuff regarding the repository in README.MD fil
 
 In this step, created wiki page in the WebMobileProgramming repository for ICP 1. The wiki page which is displayed now is created.
 
-## **7. Fork any existing repository (Ex: https://github.com/angular/angular)**
 
-Bellow are the screenshots shows forking of repositories.
-
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Forking%20Repo.png]]
-
-
-## **8. Create a branch for your repo and make a pull request**
+## **7. Create a branch for your repo and make a pull request**
 
 * By using GitBash, created branch for my repository from master branch, then pushed the created branch to remote repository.
 * Made some changes locally in the created branched, then pushed the changes and merged the changes to the master. 
@@ -72,7 +66,7 @@ Bellow are the screenshots shows forking of repositories.
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Merge%20branch.png]]
 
 
-## **9. Create an issue and describe your pull request**
+## **8. Create an issue and describe your pull request**
 
  * Screenshots below shows how to create an issue in GitHub.
 
@@ -84,11 +78,18 @@ Bellow are the screenshots shows forking of repositories.
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Pull%20Request%20success.png]]
 
-## **10. Sync both local repositories with the source and documentation folders with the remote repository**
+## **9. Sync both local repositories with the source and documentation folders with the remote repository**
 Below screenshots shows my local repository is in sync with the master on GitHub. 
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Sync%20Rep.png]]
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Sync%20Rep1.png]]
+
+
+## **7. Fork any existing repository (Ex: https://github.com/angular/angular)**
+
+Bellow are the screenshots shows forking of repositories.
+
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Forking%20Repo.png]]
 
 ## Video Link:
