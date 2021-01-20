@@ -36,19 +36,16 @@ Here I have copied some of the screenshots into document folder in the local rep
 
 Created index.html file in source folder by using WebStorm IDE and then committed and  pushed the changes to remote repository.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/CreatingHTMLFile_ScreenShots/creating%20Html%20file.png]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Index%20HTML%20creation.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/CreatingHTMLFile_ScreenShots/Indexfile.png]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Index%20file%20push.png]]
 
-and the output of index.html file is as shown in below image:
-
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/CreatingHTMLFile_ScreenShots/OutPut.PNG]]
 
 ## **5. Write about your repository in README.MD file**
 
 In this step I have written some stuff regarding the repository in README.MD file as shown in below image.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/ReadMeFile_ScreenShots/ReadMeFile.PNG]] 
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/ReadMe.png]] 
 
 
 ## **6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)**
@@ -59,9 +56,8 @@ In this step, created wiki page in the WebMobileProgramming repository for ICP 1
 
 Bellow are the screenshots shows forking of repositories.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/ForkingRepo_ScreenShots/Forking.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Forking%20Repo.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/ForkingRepo_ScreenShots/AfterForking.PNG]]
 
 ## **8. Create a branch for your repo and make a pull request**
 
@@ -69,29 +65,30 @@ Bellow are the screenshots shows forking of repositories.
 * Made some changes locally in the created branched, then pushed the changes and merged the changes to the master. 
 * Bellow are the screenshots for the above procedure.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/CreatingBranch_%26_PullRequest_ScreenShots/creating%20and%20pushing%20branch.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/New%20branch.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/CreatingBranch_%26_PullRequest_ScreenShots/branch%20pull.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Push%20code%20to%20new%20branch.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Merge_Branch%26Master_ScreenShots/branch%20changes%20commit%20%26push.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Merge%20branch.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Merge_Branch%26Master_ScreenShots/master%20merge.PNG]]
 
 ## **9. Create an issue and describe your pull request**
 
  * Screenshots below shows how to create an issue in GitHub.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/IssueCreation_ScreenShots/IssueCreation.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Merge%20Pull%20Requesr.png]]
 
 * Bellow screenshot shows how to create pull request in GitHub.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Pull%20Request_ScreenShots/Pull%20Request.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Pull%20request%20screen.png]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/Pull%20Request_ScreenShots/Merge%20pull%20request.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Pull%20Request%20success.png]]
 
 ## **10. Sync both local repositories with the source and documentation folders with the remote repository**
 Below screenshots shows my local repository is in sync with the master on GitHub. 
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP1/Documentation/SyncLocalRepoWithRemoteRepo_ScreenShots/Sync.PNG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Sync%20Rep.png]]
+
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP1/Documentation/Sync%20Rep1.png]]
 
 ## Video Link:
