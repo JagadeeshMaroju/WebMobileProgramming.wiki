@@ -28,15 +28,15 @@ As a part of this task, a HTML file is created and in a single file various exam
 **Code:**
 * HTML File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/HtmlIndexFile.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/Index%20file%20creation.png]]
 
 * Paragraphs, Headings, unordered list, ordered list, div & span elements, blocks and inline elements:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/headingHtml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/headingHtml.JPG]]
 
 * Video:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/videoHtml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/videoHtml.JPG]]
 
 * Clickable Images and Hyperlinks:
 
