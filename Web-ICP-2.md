@@ -5,8 +5,7 @@ Jagadheesh Maroju
 
 
 # **Basics Of HTML & CSS**
-### **Objective:**
-The main objective of this ICP is to understand various HTML tags, how to write the CSS file, how to link the CSS file with the HTML file.
+
 ### **Software Requirements:**
 * WebStorm
 * GitHub
