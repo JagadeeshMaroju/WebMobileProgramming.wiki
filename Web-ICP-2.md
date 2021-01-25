@@ -77,7 +77,7 @@ CSS File:
 
 **Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/googleoutput.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/googleoutput.png]]
 
 ### **Task 3: **
 
