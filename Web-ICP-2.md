@@ -1,10 +1,9 @@
 # **Web In Class Programming(ICP)- 2**
 
 ### **Submitted By**
-Pujitha Sakhavarapu,
+Jagadheesh Maroju,
 
-Class Id: 33,
-Student Id: 16299783
+
 # **Basics Of HTML & CSS**
 ### **Objective:**
 The main objective of this ICP is to understand various HTML tags, how to write the CSS file, how to link the CSS file with the HTML file.
