@@ -89,16 +89,16 @@ By using div, span elements HTML code was implemented and for styling I have use
 
 HTML File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/gridhtml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/Grid%20Html.png]]
 
 CSS File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/gridcss.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/Grid%20Css.png]]
 
 **Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/gridoutput.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/Grid%20Output.png]]
 
 ### **YouTube Video link:**
 
-[Click Here ](https://youtu.be/P88CCKGp2p4) for video.
+[Click Here ]() for video.
