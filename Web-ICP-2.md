@@ -62,18 +62,18 @@ As a part of this task, a HTML file is created and in a single file various exam
 **Implementation:**
 * To do this task, I have used the in-class source code as a base code and then added the notifications icon and the photograph to the code.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/imageicon.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/imageicon.JPG]]
 
 * To have a recently opened tabs, used div elements in HTML and Flex for styling in CSS file
 HTML File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/tab1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/tab1.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/tab2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/tab2.JPG]]
 
 CSS File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/tabcss.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/tabcss.JPG]]
 
 **Output:**
 
