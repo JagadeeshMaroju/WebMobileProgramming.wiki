@@ -1,7 +1,7 @@
 # **Web In Class Programming(ICP)- 2**
 
 ### **Submitted By**
-Jagadheesh Maroju,
+Jagadheesh Maroju
 
 
 # **Basics Of HTML & CSS**
