@@ -40,21 +40,21 @@ As a part of this task, a HTML file is created and in a single file various exam
 
 * Clickable Images and Hyperlinks:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/LinkHtml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/LinkHtml.JPG]]
 
 **Output:**
 
 * Headings and unordered list:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/headingOutputHrml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/headingOutputHtml.png]]
 
 * Order list, Paragraphs and Video:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/videoHtmloutpu.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/videoHtmloutpu.JPG]]
 
 * Clickable Images and Hyperlinks:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/linkoutphtml.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP2/Documentation/linkoutphtml.JPG]]
 
 ### **Task 2: CSS **
 **_Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google._**
