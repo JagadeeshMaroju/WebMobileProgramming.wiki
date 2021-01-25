@@ -56,7 +56,7 @@ As a part of this task, a HTML file is created and in a single file various exam
 
 [[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP2/Documentation/linkoutphtml.JPG]]
 
-### **Task 2: **
+### **Task 2: CSS **
 **_Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google._**
 
 **Implementation:**
