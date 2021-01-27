@@ -101,4 +101,4 @@ CSS File:
 
 ### **YouTube Video link:**
 
-[Click Here ]() for video.
+[Click Here ](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=337a7a2c-42ae-4484-81c1-acbd010d7aea) for video.
