@@ -19,27 +19,27 @@ The main objective of this ICP is to learn about the responsive web design, Boot
 
 **Code:**
 * HTML Code:
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Source/RockPaperScissor.html) for html source code.
+[Click Here ](https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Source/RockPaperScissor.html) for html source code.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Html.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Html.JPG]]
 
 * Css Code:
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Source/CssFiles/stylesheet1.css) for CSS source code.
+[Click Here ](https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Source/CssFiles/stylesheet1.css) for CSS source code.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Css.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Css.JPG]]
 
 * Java Script Code:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Js.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Js.JPG]]
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Source/ScriptFiles/script.js) for Java Sript source code.
+[Click Here ](https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Source/ScriptFiles/script.js) for Java Sript source code.
 
 **Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Output1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Output1.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Op3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Op3.JPG]]
 
 ### **Task 2:**
 **_RWD Task_**
@@ -52,30 +52,27 @@ Todo this task, we are using a Responsive Web design which is discussed in the c
 **Code:**
 * HTML Code:
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Source/RwdTask.html) for HTML source code.
+[Click Here ](https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Source/RwdTask.html) for HTML source code.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q1Html1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q1Html1.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Html2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q2Html2.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Op3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q2Op3.JPG]]
 
 * Css Code:
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Source/CssFiles/stylesheet2.css) for CSS source code.
+[Click Here ](https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Source/CssFiles/stylesheet2.css) for CSS source code.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Css.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q2Css.JPG]]
 
 
 **Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2op1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q2op1.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Op2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP3/Documentation/Q2Op2.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Op4.JPG]]
-
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP3/Documentation/Q2Op5.JPG]]
 
 
 ### **YouTube Video link:**
