@@ -75,6 +75,6 @@ Todo this task, we are using a Responsive Web design which is discussed in the c
 
 
 
-### **YouTube Video link:**
+### **Video link:**
 
 [Click Here ](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e3ff3808-9a32-4c1e-896b-acc40003cb8c) for the link
