@@ -66,8 +66,3 @@ The main objective of this ICP is to understand the object oriented JavaScript u
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP4/Documentation/Task2Output.png]]
 
-
-
-### **YouTube Video link:**
-
-[Click Here ]() for video.
