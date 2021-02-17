@@ -52,7 +52,7 @@ The task given is to design the ToDo application with add and delete functionali
 
 * JavaScript File:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP5/Documentation/T2J1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP5/Documentation/T2J.png]]
 
 
 **Output:**
