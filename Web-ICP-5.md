@@ -57,13 +57,9 @@ The task given is to design the ToDo application with add and delete functionali
 
 **Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP5/Documentation/T2J1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP5/Documentation/T2O.png]]
 
 **Final Output:**
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP5/Documentation/FO.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP5/Documentation/FO.png]]
 
-
-### **YouTube Video link:**
-
-[Click Here ](https://youtu.be/4xHG8nJuxfo) for video.
