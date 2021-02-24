@@ -43,4 +43,4 @@ The main objective of this ICP is to understand concepts of routers, services, H
 
 * Navigation Page:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Web_Programming/Web_ICP6/Documentation/nav.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Web_ICP6/Documentation/nav.JPG]]
