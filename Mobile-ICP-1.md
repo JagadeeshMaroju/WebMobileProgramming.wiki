@@ -25,40 +25,36 @@ The main objective of this ICP is to understand about android programming, insta
 
 * The layout file for the login page is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/c1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/c1.JPG]]
 
 * The validation process is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/c2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/c2.PNG]]
 
 * Home page layout file is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/c3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/c3.JPG]]
 
 * When the user hits the logout button, it has to redirect to the login page which is done by the following code:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/c4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/c4.JPG]]
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/tree/master/Mobile_Programming/Mob_ICP_8/Source) for source code.
 
 **Output:**
 
 * This is a login page of an application.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/o2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/o2.PNG]]
 
 * This is a directed Home page where log-in button is clicked.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/o3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/o3.PNG]]
 
 * After logout button is clicked on home page it will redirect to main login page.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/o1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/o1.PNG]]
 
 * Validation message is displayed on entering invalid username or password.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_8/Documentation/o4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_1/Documentation/o4.PNG]]
 
-### **YouTube Video link:**
-
-[Click Here ](https://youtu.be/gPWtljcWZOI) for video.
