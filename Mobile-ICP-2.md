@@ -49,8 +49,8 @@ The main objective of this ICP is to understand the concepts of intents, layouts
 
 * When the user clicks the summary button the content displayed is as follows:
 
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o5.JPG]]
 
 * The order button takes us to use the email intent which is as follows:
 
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o5.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o4.JPG]]
