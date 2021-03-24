@@ -25,40 +25,32 @@ The main objective of this ICP is to understand the concepts of intents, layouts
 
 * The layout file for the pizza ordering page is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/c1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/c1.JPG]]
 
 * Summary layout file is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/c2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/c2.JPG]]
 
 * code of sending email is as follows: 
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/c3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/c3.JPG]]
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/tree/master/Mobile_Programming/Mob_ICP_2/Source/PizzaOrder) for source code.
 
 **Output:**
 
-* App Icon:
-
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/o1.JPG]]
 
 * The main screen takes the input from the user.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/o2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o2.JPG]]
 
 * When the user enters the given choice and the user has two options namely the order and summary.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/o3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o3.JPG]]
 
 * When the user clicks the summary button the content displayed is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/o4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o4.JPG]]
 
 * The order button takes us to use the email intent which is as follows:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_2/Documentation/o5.JPG]]
-
-### **YouTube Video link:**
-
-[Click Here ](https://youtu.be/xCbmK4nlWjU) for video.
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_2/Documentation/o5.JPG]]
