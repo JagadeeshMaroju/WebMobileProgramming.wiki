@@ -1,10 +1,9 @@
 # **Mobile In Class Programming(ICP)- 4**
 
 ### **Submitted By**
-Pujitha Sakhavarapu,
+Jagadheesh Maroju,
 
-Class Id: 33,
-Student Id: 16299783
+Student Id: 16297112
 # **Accessing the hardware components of the Android system**
 ### **Overview:**
 The main objective of this ICP is to implementing how to access the different components of the Android system such as the camera, location, and sensors.
