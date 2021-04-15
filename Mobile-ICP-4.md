@@ -76,6 +76,6 @@ The main objective of this ICP is to implementing how to access the different co
 
 * Save Notes Screen:
 
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_4/Documentation/o5.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_4/Documentation/o5.PNG]]
 
  
