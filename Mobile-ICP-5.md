@@ -1,10 +1,9 @@
-# **Mobile In Class Programming(ICP)- 4**
+# **Mobile In Class Programming(ICP)- 5**
 
 ### **Submitted By**
-Pujitha Sakhavarapu,
+Jagadheesh Maroju,
 
-Class Id: 33,
-Student Id: 16299783
+Student Id: 16297112
 # **Working with SQLite and Firebase**
 ### **Overview:**
 The main objective of this ICP is to implementation of SQLite and Firebase databases..
@@ -32,7 +31,6 @@ Add the following functionality to the app:
 [[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c1_2.JPG]]
 
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/tree/master/Mobile_Programming/Mob_ICP_5/Source/SQLite) for source code.
 
 **Output:**
 * Main Activity Screen
@@ -73,8 +71,6 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 
 [[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c2_2.JPG]]
 
-
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/tree/master/Mobile_Programming/Mob_ICP_5/Source/Firebase) for source code.
 
 **Output:**
 * Welcome Screen
