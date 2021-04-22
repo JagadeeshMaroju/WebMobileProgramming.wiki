@@ -92,5 +92,5 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_4.JPG]]
 
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_5.JPG]]
+
 
