@@ -47,7 +47,6 @@ Add the following functionality to the app:
 
 [[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_4.JPG]]
 
-[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_5.JPG]]
 
 ### **Task 2:**
 **_Firebase:_**
