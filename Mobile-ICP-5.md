@@ -24,30 +24,30 @@ Add the following functionality to the app:
 * Used the Source Code given.
 * In Employee Activity, in xml file added to button update and delete.
  
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c1_1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/c1_1.JPG]]
 
 * In java file implemented the update record and delete record functionality.
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c1_2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/c1_2.JPG]]
 
 
 
 **Output:**
 * Main Activity Screen
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o1_1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_1.JPG]]
 
 * Employer Activity Screen:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o1_2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_2.JPG]]
 
 * Employeee Activity Screen:
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o1_3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_3.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o1_4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_4.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o1_5.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o1_5.JPG]]
 
 ### **Task 2:**
 **_Firebase:_**
@@ -66,34 +66,32 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 * In Firebase website, Created a account, Project in it and for android application registered the app and then replaced the corresponding google services json file to app folder in the project.
 * In Home activity added a logout button and implemented logout functionality(redirection to the login page) in home activity java file.
  
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c2_1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/c2_1.JPG]]
 
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/c2_2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/c2_2.JPG]]
 
 
 **Output:**
 * Welcome Screen
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_1.JPG]]
 
 * SignUp  Screen
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_2.JPG]]
 
 * FireBase app
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2.JPG]]
 
 * Login Screen
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_3.JPG]]
 
 * Home Activity Screen
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_4.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_5.JPG]]
-* After Logout 
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_5/Documentation/o2_5.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_5/Documentation/o2_6.JPG]]
