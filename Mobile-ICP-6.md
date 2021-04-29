@@ -28,25 +28,22 @@ The main objective of this ICP is to implementation of Speech to Text and Text t
 * Used the Source Code given.
 * In Main Activity java file, below code  has been added.
  
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/c1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/c1.JPG]]
 
-[Click Here ](https://github.com/pujithasak/WebMobileProgramming/tree/master/Mobile_Programming/Mob_ICP_6/Source/SpeechToText) for source code.
 
 **Output:**
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o1.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o1.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o2.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o3.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o3.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o4.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o4.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o5.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o5.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/06.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/06.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o7.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o7.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o8.JPG]]
 
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o8.JPG]]
-
-[[https://github.com/pujithasak/WebMobileProgramming/blob/master/Mobile_Programming/Mob_ICP_6/Documentation/o9.JPG]]
+[[https://github.com/JagadeeshMaroju/WebMobileProgramming/blob/main/Mob_ICP_6/Documentation/o9.JPG]]
